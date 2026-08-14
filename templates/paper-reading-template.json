@@ -1,0 +1,113 @@
+{
+  "paperReading": {
+    "basicInfo": {
+      "titleEn": "",
+      "titleZh": "",
+      "authors": [
+        {
+          "name": "",
+          "affiliation": "",
+          "role": "author"
+        }
+      ],
+      "publicationInfo": {
+        "journalName": "",
+        "journalAbbr": "",
+        "year": 0,
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": ""
+      },
+      "field": "",
+      "keywords": [],
+      "abstract": ""
+    },
+    "contentAnalysis": {
+      "researchQuestions": [
+        {
+          "id": "RQ1",
+          "question": "",
+          "importance": ""
+        }
+      ],
+      "theoreticalFramework": {
+        "mainTheories": [],
+        "conceptualModels": [],
+        "theoreticalContribution": ""
+      },
+      "methodology": {
+        "type": "empirical|qualitative|theoretical",
+        "approach": "",
+        "sample": {
+          "size": 0,
+          "description": ""
+        },
+        "dataCollection": "",
+        "dataAnalysis": ""
+      },
+      "keyFindings": [
+        {
+          "finding": "",
+          "evidence": "",
+          "significance": ""
+        }
+      ]
+    },
+    "criticalAnalysis": {
+      "strengths": [
+        {
+          "aspect": "",
+          "description": ""
+        }
+      ],
+      "limitations": [
+        {
+          "aspect": "",
+          "description": "",
+          "impact": ""
+        }
+      ],
+      "futureDirections": [
+        {
+          "direction": "",
+          "rationale": ""
+        }
+      ]
+    },
+    "applicationValue": {
+      "practicalImplications": [
+        {
+          "area": "",
+          "implication": ""
+        }
+      ],
+      "policyRelevance": [
+        {
+          "policy": "",
+          "relevance": ""
+        }
+      ],
+      "relatedPapers": [
+        {
+          "title": "",
+          "authors": "",
+          "year": 0,
+          "relevance": ""
+        }
+      ]
+    },
+    "readingNotes": {
+      "personalReflections": "",
+      "discussionPoints": [],
+      "researchInspiration": ""
+    },
+    "metadata": {
+      "readingDate": "",
+      "reader": "",
+      "readingTime": 0,
+      "rating": 0,
+      "status": "completed|in-progress|to-read"
+    }
+  }
+}
